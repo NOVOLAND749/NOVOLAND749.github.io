@@ -1,426 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 5.4.0">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
-  <link rel="mask-icon" href="/images/logo.svg" color="#222">
-
-<link rel="stylesheet" href="/css/main.css">
-
-
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-
-<script id="hexo-configurations">
-    var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"example.com","root":"/","scheme":"Pisces","version":"7.8.0","exturl":false,"sidebar":{"position":"left","display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
-  </script>
-
-  <meta property="og:type" content="website">
-<meta property="og:title" content="Hexo">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Hexo">
-<meta property="og:locale" content="en_US">
-<meta property="article:author" content="John Doe">
-<meta name="twitter:card" content="summary">
-
-<link rel="canonical" href="http://example.com/">
-
-
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome : true,
-    isPost : false,
-    lang   : 'en'
-  };
-</script>
-
-  <title>Hexo</title>
-  
-
-
-
-
-
-
-  <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
-
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
-
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yifei Hu</title>
+<meta name="description" content="Yifei Hu — PhD candidate in Computational Biology at UT Southwestern Medical Center. Machine learning for antibody structure and statistical genetics.">
+<meta property="og:title" content="Yifei Hu">
+<meta property="og:description" content="PhD candidate in Computational Biology at UT Southwestern. Antibody structure ML and statistical genetics.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
+<body>
 
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
-
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
-    </div>
-  </div>
-
-  <div class="site-meta">
-
-    <a href="/" class="brand" rel="start">
-      <span class="logo-line-before"><i></i></span>
-      <h1 class="site-title">Hexo</h1>
-      <span class="logo-line-after"><i></i></span>
-    </a>
-  </div>
-
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-    </div>
-  </div>
-</div>
-
-
-
-
-<nav class="site-nav">
-  <ul id="menu" class="main-menu menu">
-        <li class="menu-item menu-item-home">
-
-    <a href="/" rel="section"><i class="fa fa-home fa-fw"></i>Home</a>
-
-  </li>
-        <li class="menu-item menu-item-archives">
-
-    <a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>Archives</a>
-
-  </li>
-  </ul>
-</nav>
-
-
-
-
-</div>
-    </header>
-
-    
-  <div class="back-to-top">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
-
-
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
-
-          <div class="content index posts-expand">
-            
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2021/05/13/test/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="John Doe">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Hexo">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2021/05/13/test/" class="post-title-link" itemprop="url">test</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2021-05-13 19:58:30" itemprop="dateCreated datePublished" datetime="2021-05-13T19:58:30+08:00">2021-05-13</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-      
-  
-  
-  <article itemscope itemtype="http://schema.org/Article" class="post-block" lang="en">
-    <link itemprop="mainEntityOfPage" href="http://example.com/2021/05/12/hello-world/">
-
-    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
-      <meta itemprop="name" content="John Doe">
-      <meta itemprop="description" content="">
-    </span>
-
-    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
-      <meta itemprop="name" content="Hexo">
-    </span>
-      <header class="post-header">
-        <h2 class="post-title" itemprop="name headline">
-          
-            <a href="/2021/05/12/hello-world/" class="post-title-link" itemprop="url">Hello World</a>
-        </h2>
-
-        <div class="post-meta">
-            <span class="post-meta-item">
-              <span class="post-meta-item-icon">
-                <i class="far fa-calendar"></i>
-              </span>
-              <span class="post-meta-item-text">Posted on</span>
-
-              <time title="Created: 2021-05-12 02:45:27" itemprop="dateCreated datePublished" datetime="2021-05-12T02:45:27+08:00">2021-05-12</time>
-            </span>
-
-          
-
-        </div>
-      </header>
-
-    
-    
-    
-    <div class="post-body" itemprop="articleBody">
-
-      
-          <p>Welcome to <a target="_blank" rel="noopener" href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a target="_blank" rel="noopener" href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a target="_blank" rel="noopener" href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a target="_blank" rel="noopener" href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
-<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/writing.html">Writing</a></p>
-<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/server.html">Server</a></p>
-<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/generating.html">Generating</a></p>
-<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
-
-<p>More info: <a target="_blank" rel="noopener" href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
-
-      
-    </div>
-
-    
-    
-    
-      <footer class="post-footer">
-        <div class="post-eof"></div>
-      </footer>
-  </article>
-  
-  
-  
-
-
-  
-
-
-
-          </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let { activeClass } = CONFIG.comments;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
-        </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
-
-  <aside class="sidebar">
-    <div class="sidebar-inner">
-
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          Table of Contents
-        </li>
-        <li class="sidebar-nav-overview">
-          Overview
-        </li>
-      </ul>
-
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
-      </div>
-      <!--/noindex-->
-
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-  <p class="site-author-name" itemprop="name">John Doe</p>
-  <div class="site-description" itemprop="description"></div>
-</div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives/">
-        
-          <span class="site-state-item-count">2</span>
-          <span class="site-state-item-name">posts</span>
-        </a>
-      </div>
+<header class="top">
+  <a class="brand" href="#">Yifei Hu</a>
+  <nav class="scroll">
+    <a href="#research">Research</a>
+    <a href="#publications">Publications</a>
+    <a href="#news">News</a>
+    <a href="#education">Education</a>
   </nav>
-</div>
+</header>
 
+<main>
 
+<section class="band hero-band">
+  <div class="hero wrap">
+    <figure class="plate">
+      <svg viewBox="0 0 640 520" role="img" aria-labelledby="fig1t">
+        <title id="fig1t">Schematic of an IgG antibody binding an antigen, with the heavy chain, light chain, CDR-H3 loop and Fc region labelled</title>
+        <defs>
+          <g id="arm">
+            <path class="link h" d="M4 -8 L14 -48"/>
+            <path class="link l" d="M-6 -20 L-30 -50"/>
+            <ellipse class="dom l" cx="-34" cy="-72" rx="27" ry="23"/>
+            <ellipse class="dom h" cx="16" cy="-72" rx="27" ry="23"/>
+            <ellipse class="dom l" cx="-34" cy="-134" rx="27" ry="24"/>
+            <ellipse class="dom h" cx="16" cy="-134" rx="27" ry="24"/>
+            <path class="glint" d="M-52 -82 q6 -12 20 -14"/>
+            <path class="glint" d="M-2 -82 q6 -12 20 -14"/>
+            <path class="glint" d="M-52 -144 q6 -12 20 -14"/>
+            <path class="glint" d="M-2 -144 q6 -12 20 -14"/>
+            <path class="ss" d="M-8 -72 h-4"/>
+            <path class="cdr" d="M-50 -154 c-8 -16 4 -26 10 -14"/>
+            <path class="cdr" d="M-30 -156 c-2 -18 14 -18 12 -2"/>
+            <path class="cdr" d="M2 -156 c-6 -14 6 -22 10 -10"/>
+            <path class="h3" d="M14 -157 c-4 -30 30 -34 20 -2"/>
+          </g>
+        </defs>
 
-      </div>
+        <ellipse class="shadow" cx="320" cy="488" rx="150" ry="14"/>
 
+        <!-- antigen -->
+        <path class="ag" d="M150 62 c22 -30 74 -26 88 6 c14 30 -4 58 -30 64 c-30 8 -62 -4 -70 -28 c-4 -14 4 -30 12 -42z"/>
+        <path class="ag-shade" d="M150 104 c10 18 40 30 64 22 c20 -6 30 -24 28 -40 c-2 26 -24 42 -50 42 c-20 0 -36 -10 -42 -24z"/>
+        <path class="glint" d="M170 58 q14 -14 34 -12"/>
+
+        <!-- Fc stem -->
+        <path class="link h" d="M314 304 L300 326 M326 304 L340 326"/>
+        <path class="ss" d="M304 314 h32 M302 322 h36"/>
+        <ellipse class="dom h" cx="296" cy="360" rx="24" ry="31"/>
+        <ellipse class="dom h" cx="344" cy="360" rx="24" ry="31"/>
+        <ellipse class="dom h" cx="296" cy="430" rx="24" ry="31"/>
+        <ellipse class="dom h" cx="344" cy="430" rx="24" ry="31"/>
+        <path class="glint" d="M278 348 q4 -14 16 -18 M326 348 q4 -14 16 -18 M278 418 q4 -14 16 -18 M326 418 q4 -14 16 -18"/>
+
+        <!-- Fab arms -->
+        <use href="#arm" transform="translate(320 300) rotate(-36)"/>
+        <use href="#arm" transform="translate(320 300) scale(-1 1) rotate(-36)"/>
+
+        <!-- callouts -->
+        <g class="call">
+          <path d="M156 66 L96 40"/><circle cx="156" cy="66" r="3"/>
+          <text x="20" y="36">Antigen</text>
+          <path d="M238 144 L118 196"/><circle cx="238" cy="144" r="3"/>
+          <text x="20" y="214">CDR-H3 loop</text>
+          <text class="sub" x="20" y="234">hardest region to predict</text>
+          <path d="M392 176 L470 136"/><circle cx="392" cy="176" r="3"/>
+          <text x="476" y="134">Heavy chain</text>
+          <path d="M440 214 L486 236"/><circle cx="440" cy="214" r="3"/>
+          <text x="492" y="242">Light chain</text>
+          <path d="M370 432 L440 452"/><circle cx="370" cy="432" r="3"/>
+          <text x="446" y="458">Fc region</text>
+          <path d="M440 92 c-6 30 -10 60 -10 80" class="brace"/>
+          <text x="398" y="74">Variable domains</text>
+          <text class="sub" x="398" y="94">what IgRanger predicts</text>
+        </g>
+      </svg>
+      <figcaption>Fig. 1. An IgG antibody bound to its antigen, drawn schematically. IgRanger predicts the structure of the variable domains from sequence; the CDR-H3 loop (red) decides most of the binding.</figcaption>
+    </figure>
+
+    <div class="intro">
+      <img class="photo" src="images/profile.jpg" alt="Portrait of Yifei Hu" onerror="this.remove()">
+      <h1>Yifei Hu</h1>
+      <p class="role">PhD candidate in Computational Biology<br>UT Southwestern Medical Center, Dallas</p>
+      <p>I build machine learning and statistical methods for two questions: how antibodies fold and bind, and how genetic variation shapes human traits. I am advised by Dr. Changwei Li, and I develop antibody structure models with the Tao Wang lab.</p>
+      <p>Before UT Southwestern, I studied bioinformatics at Peking University (B.S. 2023).</p>
+      <p class="status"><span class="dot"></span>Graduating December 2027. Looking for Summer 2027 research internships.</p>
+      <p class="links">
+        <a id="mail" href="#" data-u="huyifei661" data-d="gmail.com">huyifei661 [at] gmail.com</a>
+        <a href="https://github.com/NOVOLAND749">GitHub</a>
+        <a href="files/Yifei_Hu_CV.pdf">CV (PDF)</a>
+      </p>
     </div>
-  </aside>
-  <div id="sidebar-dimmer"></div>
-
-
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-
-        
-
-<div class="copyright">
-  
-  &copy; 
-  <span itemprop="copyrightYear">2021</span>
-  <span class="with-love">
-    <i class="fa fa-heart"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">John Doe</span>
-</div>
-  <div class="powered-by">Powered by <a href="https://hexo.io/" class="theme-link" rel="noopener" target="_blank">Hexo</a> & <a href="https://pisces.theme-next.org/" class="theme-link" rel="noopener" target="_blank">NexT.Pisces</a>
   </div>
+</section>
 
-        
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
+<section class="band news-band" id="news">
+  <div class="wrap news">
+    <h2>News</h2>
+    <ul>
+      <li><time>Dec 2026</time><span>SHAPTrack is out on <a href="https://doi.org/10.64898/2026.12.07.772116">bioRxiv</a>, and under review at the <i>American Journal of Human Genetics</i>.</span></li>
+      <li><time>Nov 2026</time><span>Finished the Arc Institute Virtual Cell Challenge 2026 on zero-shot perturbation prediction.</span></li>
+      <li><time>2026</time><span>Two co-authored papers on spatial omics and histology representations at ICLR 2027.</span></li>
+      <li><time>2026</time><span>Two co-authored papers published in <i>Nature Communications</i>, on IL-10/IL-2 immunotherapy and on T cell receptor–antigen pairing.</span></li>
+      <li><time>Aug 2023</time><span>Started my PhD in Computational Biology at UT Southwestern.</span></li>
+    </ul>
   </div>
+</section>
 
-  
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
+<section class="band" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p class="lede">Two threads: geometric deep learning for antibody structure, and interpretable statistical genetics for multi-omics cohorts.</p>
 
-<script src="/js/utils.js"></script>
+    <article class="proj">
+      <svg class="thumb" viewBox="0 0 240 150" aria-hidden="true">
+        <path class="tmpl" d="M14 120 C40 80 62 118 86 92 S120 40 140 70 S178 120 200 84 S222 50 230 60"/>
+        <path class="pred" d="M14 118 C40 74 62 110 86 84 S112 22 140 52 S178 112 200 78 S222 44 230 54"/>
+        <path class="loop" d="M104 52 C110 14 150 18 140 52"/>
+        <g class="arrows"><path d="M86 92 v-7"/><path d="M140 70 v-16"/><path d="M200 84 v-5"/></g>
+        <text x="14" y="142">template</text><text class="r" x="226" y="142">prediction</text>
+      </svg>
+      <div>
+        <h3>IgRanger <span>Template-based flow matching for antibody structure prediction</span></h3>
+        <p>An E(n)-equivariant graph neural network, trained with flow matching, that learns how each residue moves away from its germline template. On 800 antibodies released after the other methods' training cutoffs, it had lower CDR-H3 error than AlphaFold 3, RoseTTAFold All-Atom, Chai-1, IgFold and ESM3. I am extending it to antibody–antigen binding and to mutation effects on CDR-H3.</p>
+        <p class="meta"><span class="tag">PyTorch</span><span class="tag">Equivariant GNN</span><span class="tag">Flow matching</span><span class="tag">Multi-GPU</span><span class="when">2023 – now · manuscript in preparation</span></p>
+      </div>
+    </article>
 
-<script src="/js/motion.js"></script>
+    <article class="proj">
+      <svg class="thumb" id="t-shap" viewBox="0 0 240 150" aria-hidden="true"></svg>
+      <div>
+        <h3>SHAPTrack <span>Explainable multi-omics integration for LDL cholesterol</span></h3>
+        <p>Gradient-boosted trees with SHAP attribution over genotypes and circulating metabolites. It separates genetic effects on LDL cholesterol that run through metabolites from those that metabolites mask.</p>
+        <p class="meta"><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Multi-omics</span><span class="when">2025 – 2026 · <a href="https://doi.org/10.64898/2026.12.07.772116">bioRxiv</a> · <a href="https://github.com/NOVOLAND749/SHAPTrack">code</a> · under review at AJHG</span></p>
+      </div>
+    </article>
 
+    <article class="proj">
+      <svg class="thumb" id="t-gwas" viewBox="0 0 240 150" aria-hidden="true"></svg>
+      <div>
+        <h3>GenSalt <span>Genetics of salt-sensitive hypertension</span></h3>
+        <p>A mixed-model genome-wide association study of blood-pressure response to dietary sodium in about 1,900 participants of the GenSalt study, with replication in the Canadian Longitudinal Study on Aging and physiology-guided subtypes of hypertension.</p>
+        <p class="meta"><span class="tag">GWAS</span><span class="tag">SAIGE</span><span class="tag">Ensembl VEP</span><span class="when">2026 – now · manuscript drafted</span></p>
+      </div>
+    </article>
 
-<script src="/js/schemes/pisces.js"></script>
+    <article class="proj">
+      <svg class="thumb" viewBox="0 0 240 150" aria-hidden="true">
+        <g class="edges">
+          <path d="M120 22 L56 70 M120 22 L120 70 M120 22 L184 70"/>
+          <path d="M56 70 L28 122 M56 70 L74 122 M120 70 L104 122 M120 70 L136 122 M184 70 L166 122 M184 70 L212 122"/>
+        </g>
+        <path class="hot" d="M120 22 L184 70 L212 122"/>
+        <circle class="node big" cx="120" cy="22" r="11"/>
+        <circle class="node" cx="56" cy="70" r="8"/><circle class="node" cx="120" cy="70" r="8"/><circle class="node hotn" cx="184" cy="70" r="8"/>
+        <circle class="leaf" cx="28" cy="122" r="6"/><circle class="leaf" cx="74" cy="122" r="6"/><circle class="leaf" cx="104" cy="122" r="6"/><circle class="leaf" cx="136" cy="122" r="6"/><circle class="leaf" cx="166" cy="122" r="6"/><circle class="leaf hotn" cx="212" cy="122" r="6"/>
+        <text x="140" y="26">scale</text><text x="196" y="74">locus</text><text class="r" x="226" y="144">pair</text>
+      </svg>
+      <div>
+        <h3>GIFA-C <span>Measurement scale versus gene–environment interaction in metabolomics</span></h3>
+        <p>A hierarchical Bayesian model that separates measurement-scale effects shared across genetic loci from gene–environment interactions specific to one locus or one locus–metabolite pair, applied to 722 locus–metabolite pairs across 34 contexts in the Canadian Longitudinal Study on Aging.</p>
+        <p class="meta"><span class="tag">Hierarchical Bayes</span><span class="tag">Metabolomics</span><span class="tag">G×E</span><span class="when">2026 – now</span></p>
+      </div>
+    </article>
 
+    <article class="proj">
+      <svg class="thumb" id="t-spatial" viewBox="0 0 240 150" aria-hidden="true"></svg>
+      <div>
+        <h3>Spatial omics <span>Histology representations and spatial feature ranking</span></h3>
+        <p>Benchmarked six histology encoders, including the UNI2-h foundation model, against cell-composition targets from a colorectal Xenium cohort, and validated LION, a method that ranks features from spatial neighborhoods, on Xenium and TCR-profiled tumors.</p>
+        <p class="meta"><span class="tag">Xenium</span><span class="tag">Foundation models</span><span class="tag">TCR</span><span class="when">2025 – 2026 · two papers at ICLR 2027</span></p>
+      </div>
+    </article>
 
-<script src="/js/next-boot.js"></script>
+    <article class="proj">
+      <svg class="thumb" id="t-vcc" viewBox="0 0 240 150" aria-hidden="true"></svg>
+      <div>
+        <h3>Virtual Cell Challenge <span>Zero-shot perturbation prediction</span></h3>
+        <p>For the Arc Institute challenge, I adapted guided sparse factor analysis to predict transcriptional responses to unseen genetic perturbations, with a low-rank transfer model that weights information by cellular context.</p>
+        <p class="meta"><span class="tag">Single-cell</span><span class="tag">Factor models</span><span class="when">Aug – Nov 2026</span></p>
+      </div>
+    </article>
+  </div>
+</section>
 
+<section class="band alt" id="publications">
+  <div class="wrap">
+    <h2>Publications</h2>
+    <ol class="pubs">
+      <li>
+        <div class="venue"><b>bioRxiv</b>2026</div>
+        <div>
+          <p class="pt">Explainable multi-omics integration using SHAPTrack distinguishes metabolite-mediated and metabolite-masked genetic effects on LDL cholesterol</p>
+          <p class="au"><b>Hu Y</b>, Zhang R, Liu Y, Li M, Kelly TN, Wang T, Xiao G, Chen J, He J, Li C</p>
+          <p class="pl">Under review at <i>American Journal of Human Genetics</i> · <a href="https://doi.org/10.64898/2026.12.07.772116">preprint</a> · <a href="https://github.com/NOVOLAND749/SHAPTrack">code</a></p>
+        </div>
+      </li>
+      <li>
+        <div class="venue"><b>ICLR</b>2027</div>
+        <div>
+          <p class="pt">Local influence inference: learning shared feature rankings from spatial neighborhoods</p>
+          <p class="au">Yao J, Zhang W, Shi W, <b>Hu Y</b>, Quan P, Xiao G, Wang T</p>
+          <p class="pl">International Conference on Learning Representations</p>
+        </div>
+      </li>
+      <li>
+        <div class="venue"><b>ICLR</b>2027</div>
+        <div>
+          <p class="pt">Diagnosing spatial prediction in histology representations</p>
+          <p class="au">Yao J, Shi W, Cai L, Jiang Y, <b>Hu Y</b>, Xie Y, Xiao G</p>
+          <p class="pl">International Conference on Learning Representations</p>
+        </div>
+      </li>
+      <li>
+        <div class="venue"><b>Nat. Commun.</b>2026</div>
+        <div>
+          <p class="pt">Tumor-targeted IL-10 synergizes with IL-2 to enhance antitumor immunity while minimizing immune-related adverse events</p>
+          <p class="au">Sun Z, <b>Hu Y</b>, Moore C, Sumer BD, Wang T, Qiao J</p>
+          <p class="pl"><i>Nature Communications</i> 17:10767 · <a href="https://doi.org/10.1038/s41467-026-77461-9">paper</a></p>
+        </div>
+      </li>
+      <li>
+        <div class="venue"><b>Nat. Commun.</b>2026</div>
+        <div>
+          <p class="pt">Deciphering small sequence differences in T cell receptor–antigen pairing</p>
+          <p class="au">Han Y, Yang Y, Zhu J, Fattah FJ, von Itzstein MS, Zhang M, Bermack C, Jiang P, Singh S, Tian Y, <b>Hu Y</b>, et al. (39 authors)</p>
+          <p class="pl"><i>Nature Communications</i> 17:7511 · <a href="https://doi.org/10.1038/s41467-026-73396-3">paper</a></p>
+        </div>
+      </li>
+    </ol>
+    <h3 class="sub">In preparation</h3>
+    <ul class="prep">
+      <li><b>Hu Y</b>, et al. Template-based flow matching for antibody structure prediction with IgRanger.</li>
+      <li><b>Hu Y</b>, et al. A gene-based measure of blood pressure salt sensitivity identifies genomically distinct hypertension subtypes.</li>
+    </ul>
+  </div>
+</section>
 
+<section class="band" id="education">
+  <div class="wrap edu">
+    <h2>Education</h2>
+    <div class="row"><div><b>PhD, Computational Biology</b><span>UT Southwestern Medical Center, Dallas, TX</span></div><time>2023 – Dec 2027 (expected)</time></div>
+    <div class="row"><div><b>B.S., Bioinformatics</b><span>Peking University, Beijing</span></div><time>2019 – 2023</time></div>
+  </div>
+</section>
 
+</main>
 
-  
+<footer class="band foot">
+  <div class="wrap">
+    <p>Yifei Hu · Dallas, Texas · Last updated December 2026</p>
+  </div>
+</footer>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-  
-
+<script src="main.js"></script>
 </body>
 </html>
