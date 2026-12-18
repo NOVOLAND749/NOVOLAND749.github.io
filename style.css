@@ -11,6 +11,7 @@
   --blue:light-dark(#0b4f8a,#4d9be0);
   --blue-deep:light-dark(#083a66,#2f6fae);
   --blue-pale:light-dark(#c9dbee,#27435f);
+  --blue-mid:light-dark(#4f8fd0,#6fb2ef);
   --band:light-dark(#0b4f8a,#0c2740);
   --band-ink:#f3f6fb;
   --serif:"Literata",Georgia,"Times New Roman",serif;
@@ -57,18 +58,21 @@ h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:28px}
 .links a:hover{border-color:var(--red);color:var(--red)}
 
 /* figure drawing */
-.dom{stroke-width:1.5}
-.dom.h{fill:var(--blue);stroke:var(--blue-deep)}
-.dom.l{fill:var(--blue-pale);stroke:color-mix(in srgb,var(--blue) 45%,var(--blue-pale))}
-.link{fill:none;stroke-width:5;stroke-linecap:round}
-.link.h{stroke:var(--blue)}
-.link.l{stroke:var(--blue-pale)}
-.ss{stroke:var(--muted);stroke-width:2;stroke-linecap:round}
-.glint{fill:none;stroke:#fff;stroke-opacity:.55;stroke-width:3;stroke-linecap:round}
-.cdr{fill:none;stroke:var(--ink);stroke-opacity:.55;stroke-width:3;stroke-linecap:round}
-.h3{fill:none;stroke:var(--red);stroke-width:6;stroke-linecap:round}
-.ag{fill:var(--red-pale);stroke:var(--red-deep);stroke-width:1.5}
-.ag-shade{fill:var(--red-deep);opacity:.55}
+.sf path{fill:none;stroke:var(--blue);stroke-width:16;stroke-linecap:round}
+.sb path{fill:none;stroke:var(--blue-pale);stroke-width:14;stroke-linecap:round}
+.tf{fill:none;stroke:var(--blue);stroke-width:6;stroke-linecap:round}
+.tb{fill:none;stroke:var(--blue-pale);stroke-width:5;stroke-linecap:round}
+.gl{fill:none;stroke:#fff;stroke-opacity:.45;stroke-width:2.5;stroke-linecap:round}
+.cdr1,.cdr2{fill:none;stroke:var(--blue-mid);stroke-width:6;stroke-linecap:round}
+.cdr2{stroke-width:5;opacity:.7}
+.h3t{fill:none;stroke:var(--muted);stroke-width:4;stroke-dasharray:1 7;stroke-linecap:round}
+.h3m{fill:none;stroke:var(--red);stroke-width:5;stroke-linecap:round}
+.h3p{fill:none;stroke:var(--red);stroke-width:7;stroke-linecap:round}
+.disp{stroke:var(--ink);stroke-width:1.6}
+.ahd{fill:var(--ink)}
+.seq .fw{fill:var(--blue-pale)}
+.seq .c12{fill:var(--blue-mid)}
+.seq .c3{fill:var(--red)}
 .shadow{fill:var(--ink);opacity:.07}
 .call path{fill:none;stroke:var(--muted);stroke-width:1}
 .call .brace{stroke-dasharray:3 4}
